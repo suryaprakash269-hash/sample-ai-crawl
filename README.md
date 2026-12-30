@@ -21,7 +21,7 @@ A single-file, zero-dependency static landing page for **Anrics AI Technologies 
 * **Industries (`#industries`):** Target verticals including Manufacturing, Logistics, Healthcare, Financial services, Retail, B2B services, Global Capability Centres, and Enterprise operations[cite: 1].
 * **Engagement Model (`#engagement`):** Two-phase land-and-expand structure comparing a one-time modernization sprint with a recurring managed cloud and change subscription[cite: 1].
 * **Insights (`#insights`):** Three proposed editorial topic cards linking to the contact section[cite: 1].
-* **CTA Band & Contact (`#contact`):** Callout banner, Hyderabad / Bengaluru engagement summary, and an interactive front-end enquiry form with client-side validation and a status notice[cite: 1].
+* **CTA Band & Contact (`#contact`):** Callout banner, Hyderabad / Bengaluru engagement summary, and a direct email link to `anricsinc@gmail.com`. The static site does not submit contact forms or send email through a backend.
 * **Footer:** Brand mark, dynamically updated copyright year, and quick navigation links[cite: 1].
 
 ## Project Structure
