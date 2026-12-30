@@ -24,6 +24,12 @@ A single-file, zero-dependency static landing page for **Anrics AI Technologies 
 * **CTA Band & Contact (`#contact`):** Callout banner, Hyderabad / Bengaluru engagement summary, and a direct email link to `anricsinc@gmail.com`. The static site does not submit contact forms or send email through a backend.
 * **Footer:** Brand mark, dynamically updated copyright year, and quick navigation links[cite: 1].
 
+## Deploy on Render
+
+This site is served directly from the repository root; it has no build step or `build/` output directory. The Render Blueprint in `render.yaml` leaves the build command empty and publishes `.` (the directory containing `index.html`, `styles.css`, and `script.js`).
+
+For an existing Render service that is not managed by a Blueprint, update **Settings > Build & Deploy** to use a blank build command and `.` as the publish directory. A `render.yaml` file does not automatically replace settings on a dashboard-managed service.
+
 ## Project Structure
 
 ```text
