@@ -16,11 +16,11 @@ A single-file, zero-dependency static landing page for **Anrics AI Technologies 
 * **About (`#about`):** Company background, mission, and a promise panel highlighting business logic preservation, traceability, client ownership, and continuous post-launch change.
 * **How It Works (`#how`):** Four-stage modernization pipeline (*Reverse-engineer & specify*, *Generate & verify*, *Deploy to your cloud*, *Continuously evolve*)[cite: 1].
 * **Services (`#services`):** Six-card grid covering Legacy Application Discovery, Spec-Driven Modernization, AI App & Test Engineering, Cloud Migration & Deployment, Managed Cloud Operations, and Change-as-a-Service[cite: 1].
-* **Solutions (`#solutions`):** Four solution cards for legacy monolith transformation, internal tools/workflow renewal, customer/partner portals, and managed application evolution[cite: 1].
+* **Solutions (`#solutions`):** The Alchemy by Anrics AI solution family: Alchemy Legacy Modernization, Alchemy Workflow Renewal, Alchemy Digital Portals, and Alchemy Managed Evolution. These offerings describe the company's documented specification-led modernization, portal/workflow renewal, and managed evolution capabilities; no proprietary platform or unverified IP is claimed.
 * **Why Anrics AI (`#advantage`):** Comparison table contrasting traditional IT agencies, raw AI coding tools, and the Anrics AI specification-led approach[cite: 1].
 * **Industries (`#industries`):** Target verticals including Manufacturing, Logistics, Healthcare, Financial services, Retail, B2B services, Global Capability Centres, and Enterprise operations[cite: 1].
 * **Engagement Model (`#engagement`):** Two-phase land-and-expand structure comparing a one-time modernization sprint with a recurring managed cloud and change subscription[cite: 1].
-* **Insights (`#insights`):** Three proposed editorial topic cards linking to the contact section[cite: 1].
+* **Insights (`#insights`):** Ten proposed editorial topic cards—two each for BFSI, government, manufacturing, logistics, and healthcare. Each focuses on one operational pain and describes qualitative benefits from specification-led modernization or managed evolution; no numerical ROI is promised.
 * **CTA Band & Contact (`#contact`):** Callout banner, Hyderabad / Bengaluru engagement summary, and a direct email link to `anricsinc@gmail.com`. The static site does not submit contact forms or send email through a backend.
 * **Footer:** Brand mark, dynamically updated copyright year, and quick navigation links[cite: 1].
 
