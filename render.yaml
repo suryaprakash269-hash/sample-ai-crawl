@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sample-ai-crawl
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

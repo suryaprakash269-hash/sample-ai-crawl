@@ -16,8 +16,3 @@ links.querySelectorAll('a').forEach(link => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
-
-document.getElementById('contactForm').addEventListener('submit', event => {
-  event.preventDefault();
-  document.getElementById('notice').style.display = 'block';
-});
